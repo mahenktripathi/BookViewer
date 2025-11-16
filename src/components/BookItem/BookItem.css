@@ -1,0 +1,158 @@
+.book-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.book-item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.book-item__content {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.book-item__image-container {
+  flex-shrink: 0;
+}
+
+.book-item__image {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.book-item__details {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-item__title {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  line-height: 1.3;
+}
+
+.book-item__toggle {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.book-item__toggle:hover {
+  background-color: #0056b3;
+}
+
+.book-item__toggle:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
+
+.book-item__toggle:active {
+  background-color: #004085;
+}
+
+.book-item__description {
+  margin: 0;
+  color: #555;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.book-item__no-description {
+  margin: 0;
+  color: #999;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.book-item__actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.book-item__edit-button,
+.book-item__delete-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.book-item__edit-button {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.book-item__edit-button:hover {
+  background-color: #e0a800;
+}
+
+.book-item__edit-button:focus {
+  outline: 2px solid #ffc107;
+  outline-offset: 2px;
+}
+
+.book-item__edit-button:active {
+  background-color: #d39e00;
+  transform: scale(0.98);
+}
+
+.book-item__delete-button {
+  background-color: #dc3545;
+  color: white;
+}
+
+.book-item__delete-button:hover {
+  background-color: #c82333;
+}
+
+.book-item__delete-button:focus {
+  outline: 2px solid #dc3545;
+  outline-offset: 2px;
+}
+
+.book-item__delete-button:active {
+  background-color: #bd2130;
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .book-item__content {
+    flex-direction: column;
+  }
+
+  .book-item__image {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    aspect-ratio: 3/4;
+  }
+
+  .book-item__title {
+    font-size: 1.25rem;
+  }
+}
+
